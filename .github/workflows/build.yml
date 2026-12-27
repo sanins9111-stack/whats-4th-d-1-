@@ -19,7 +19,7 @@ jobs:
           java-version: '17'
 
       - name: تنظیم Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
 
       - name: فعال کردن Gradle
         run: chmod +x gradlew
