@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="space_background">#080E20</color>
+    <color name="space_surface">#141E38</color>
+    <color name="space_text">#F2F4FF</color>
+    <color name="space_muted">#9BAAC8</color>
+    <color name="neon_violet">#B77CFF</color>
+    <color name="electric_blue">#5D9CFF</color>
+    <color name="bright_turquoise">#42D6C8</color>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/neon_violet</item>
+        <item name="android:windowBackground">@color/space_background</item>
+        <item name="android:statusBarColor">@color/space_background</item>
+        <item name="android:navigationBarColor">@color/space_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorControlHighlight">#55B77CFF</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+    <style name="AppTheme.Light" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#6550B8</item>
+        <item name="android:windowBackground">#F3F5FC</item>
+        <item name="android:statusBarColor">#E9ECF7</item>
+        <item name="android:navigationBarColor">#E9ECF7</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorControlHighlight">#336550B8</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
